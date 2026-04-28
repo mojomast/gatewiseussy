@@ -1,0 +1,27 @@
+# Nim build outputs
+bin/
+nimcache/
+tests/test_main
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Nimble/local artifacts
+nimbledeps/
+*.nimble-link
+htmldocs/
+
+# Generated local Gatewise exports
+*.json
+*.md
+!README.md
+
+# Tournament/local markers
+.built
+.failed
+
+# Editor/OS noise
+.DS_Store
+*.swp
+*~
